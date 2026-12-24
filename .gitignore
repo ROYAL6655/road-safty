@@ -1,0 +1,27 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# next.js
+/.next/
+/out/
+
+# local runtime data & env
+.env
+.env*.local
+data/roadguard-store.json
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+*.pt
+
+# misc
+.DS_Store
+*.pem
+npm-debug.log*
+.vercel
+*.tsbuildinfo
+next-env.d.ts
